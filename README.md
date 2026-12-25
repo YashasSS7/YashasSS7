@@ -18,7 +18,7 @@
 
 🎟️ **Student Event Management** — Full-stack event management platform with JWT authentication, QR-based tickets and organizer dashboard
 
-🌦️ **Weather Forecasting Application** — Real-time weather application using JavaScript and OpenWeather API
+
 
 ---
 
