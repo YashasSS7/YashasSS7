@@ -1,68 +1,51 @@
 # Yashas S S
 
-### Information Science & Engineering Undergraduate | Python Developer | Backend & Web Technologies
+### Information Science & Engineering Undergraduate | Python Developer | Full Stack Development
 
 🎓 B.E. Information Science & Engineering @ PES College of Engineering, Mandya
 
-💻 Interested in Backend Development • Software Engineering • Problem Solving
+💻 Software Development • Backend Engineering • Problem Solving
 
-🐍 Python • MySQL • JavaScript • React
+🐍 Python • JavaScript • C • MySQL
 
-⚙️ Building practical applications and exploring real-world engineering problems
+⚙️ React.js • Django • REST APIs • Git & GitHub
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Work
 
-- 🌐 [Web Development](https://github.com/YashasSS7/Web-Development) — Exploring web technologies and frontend development.
-- 🔐 **IoT Security & Monitoring System** — Exploring secure IoT communication, device trust and safety monitoring.
+💻 **AI Assisted Coding Workspace** — Full-stack cloud coding platform with AI-powered code generation, debugging and Docker-based execution
+
+🎟️ **Student Event Management** — Full-stack event management platform with JWT authentication, QR-based tickets and organizer dashboard
+
+🌦️ **Weather Forecasting Application** — Real-time weather application using JavaScript and OpenWeather API
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Programming Languages**
+`Python` `JavaScript` `C` `Django` `React.js`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+`HTML` `CSS` `REST APIs` `JWT Authentication`
 
-**Web Technologies**
+`MySQL` `PostgreSQL` `MongoDB` `Docker`
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-
-**Database & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+`Git` `GitHub` `VS Code`
 
 ---
 
-### 📚 Currently Learning
+### 🏆 Involvement
 
-- Advanced JavaScript
-- React.js
-- Node.js
-- Backend Development
-- Data Structures & Algorithms
+🎓 **Google Student Ambassador** — Campus initiatives and student engagement
 
----
+⚙️ **ISTE Organising Team** — Karnataka State-Level Student Convention
 
-### 📊 GitHub Statistics
-
-![Profile Views](https://komarev.com/ghpvc/?username=YashasSS7&label=Profile%20Views&color=blue&style=flat)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YashasSS7&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YashasSS7&layout=compact&theme=github_dark&hide_border=true)
+🤝 **Youth Red Cross Wing** — Community outreach and awareness activities
 
 ---
 
-### 📫 Connect With Me
+📧 Email: [yashasss755@gmail.com](mailto:yashasss755@gmail.com)  
+💼 LinkedIn: [yashasss](https://www.linkedin.com/in/yashasss)  
 
-- 💼 [LinkedIn](https://www.linkedin.com/yashas-s-s)
-- 📧 Email: Add your email address
+
+👁️ ![](https://komarev.com/ghpvc/?username=YashasSS7&label=Profile%20Views&color=blue&style=flat)
