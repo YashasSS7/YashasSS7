@@ -14,8 +14,8 @@
 
 ### 🚀 Featured Projects
 
-- 🔐 **IoT Security & Monitoring System** — Secure IoT communication, device trust and safety monitoring.
-- 💻 **Software Development Projects** — Python-based applications and web development projects.
+- 🌐 [Web Development](https://github.com/YashasSS7/Web-Development) — Exploring web technologies and frontend development.
+- 🔐 **IoT Security & Monitoring System** — Exploring secure IoT communication, device trust and safety monitoring.
 
 ---
 
@@ -31,6 +31,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 
 **Database & Tools**
 
@@ -53,16 +54,15 @@
 
 ### 📊 GitHub Statistics
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=blue&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=YashasSS7&label=Profile%20Views&color=blue&style=flat)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YashasSS7&show_icons=true&theme=github_dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YashasSS7&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
 ### 📫 Connect With Me
 
-- 💼 LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
-- 📧 Email: YOUR_EMAIL
-
+- 💼 [LinkedIn](https://www.linkedin.com/yashas-s-s)
+- 📧 Email: Add your email address
